@@ -5,10 +5,10 @@
     <link>https://zoellerk.github.io/Job-search/feed.xml</link>
     <description>RSS feed of job postings aggregated from multiple sources - optimized for Feedly</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:55:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:41:59 +0000</lastBuildDate>
     <atom:link href="https://zoellerk.github.io/Job-search/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Update - 26 New Jobs Found - System Update</title>
+      <title>Update - 37 New Jobs Found - System Update</title>
       <link>https://zoellerk.github.io/Job-search/feed.xml</link>
       <guid isPermaLink="true">https://zoellerk.github.io/Job-search/feed.xml</guid>
       <source url="https://zoellerk.github.io/Job-search/feed.xml">System Update</source>
@@ -16,10 +16,536 @@
       <dc:creator>System Update</dc:creator>
       <description>System Update
 
-&lt;h3&gt;Update Summary&lt;/h3&gt; &lt;p&gt;&lt;strong&gt;New Jobs Found:&lt;/strong&gt; 26&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Sites Checked:&lt;/strong&gt; 88/88&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Stale Listings Hidden:&lt;/strong&gt; 100 (not seen in 30+ days)&lt;/p&gt; &lt;details&gt;&lt;s...</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 System Update&lt;/div&gt;&lt;div style='font-size: 15px;'&gt;&lt;p style='line-height: 1.7; color: #333;'&gt;&amp;lt;h3&amp;gt;Update Summary&amp;lt;/h3&amp;gt;&lt;br&gt;&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;New Jobs Found:&amp;lt;/strong&amp;gt; 26&amp;lt;/p&amp;gt;&lt;br&gt;&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Sites Checked:&amp;lt;/strong&amp;gt; 88/88&amp;lt;/p&amp;gt;&lt;br&gt;&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Stale Listings Hidden:&amp;lt;/strong&amp;gt; 100 (not seen in 30+ days)&amp;lt;/p&amp;gt;&lt;br&gt;&amp;lt;details&amp;gt;&amp;lt;summary&amp;gt;&amp;lt;strong&amp;gt;Sites with New Jobs&amp;lt;/strong&amp;gt;&amp;lt;/summary&amp;gt;&lt;br&gt;&amp;lt;ul&amp;gt;&lt;br&gt;&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Idealist&amp;lt;/strong&amp;gt;: 20 new&amp;lt;/li&amp;gt;&lt;br&gt;&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;OnPurpose Careers&amp;lt;/strong&amp;gt;: 3 new&amp;lt;/li&amp;gt;&lt;br&gt;&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Packard Foundation&amp;lt;/strong&amp;gt;: 2 new&amp;lt;/li&amp;gt;&lt;br&gt;&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Democracy Forward&amp;lt;/strong&amp;gt;: 1 new&amp;lt;/li&amp;gt;&lt;br&gt;&amp;lt;/ul&amp;gt;&amp;lt;/details&amp;gt;&lt;/p&gt;&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://zoellerk.github.io/Job-search/feed.xml&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Tue, 29 Dec 2026 16:55:06 +0000</pubDate>
+&lt;h3&gt;Update Summary&lt;/h3&gt; &lt;p&gt;&lt;strong&gt;New Jobs Found:&lt;/strong&gt; 37&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Sites Checked:&lt;/strong&gt; 88/88&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Stale Listings Hidden:&lt;/strong&gt; 100 (not seen in 30+ days)&lt;/p&gt; &lt;details&gt;&lt;s...</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 System Update&lt;/div&gt;&lt;div style='font-size: 15px;'&gt;&lt;p style='line-height: 1.7; color: #333;'&gt;&amp;lt;h3&amp;gt;Update Summary&amp;lt;/h3&amp;gt;&lt;br&gt;&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;New Jobs Found:&amp;lt;/strong&amp;gt; 37&amp;lt;/p&amp;gt;&lt;br&gt;&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Sites Checked:&amp;lt;/strong&amp;gt; 88/88&amp;lt;/p&amp;gt;&lt;br&gt;&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Stale Listings Hidden:&amp;lt;/strong&amp;gt; 100 (not seen in 30+ days)&amp;lt;/p&amp;gt;&lt;br&gt;&amp;lt;details&amp;gt;&amp;lt;summary&amp;gt;&amp;lt;strong&amp;gt;Sites with New Jobs&amp;lt;/strong&amp;gt;&amp;lt;/summary&amp;gt;&lt;br&gt;&amp;lt;ul&amp;gt;&lt;br&gt;&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Idealist&amp;lt;/strong&amp;gt;: 20 new&amp;lt;/li&amp;gt;&lt;br&gt;&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;OnPurpose Careers&amp;lt;/strong&amp;gt;: 16 new&amp;lt;/li&amp;gt;&lt;br&gt;&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Democracy Forward&amp;lt;/strong&amp;gt;: 1 new&amp;lt;/li&amp;gt;&lt;br&gt;&amp;lt;/ul&amp;gt;&amp;lt;/details&amp;gt;&lt;/p&gt;&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://zoellerk.github.io/Job-search/feed.xml&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:59 +0000</pubDate>
       <category>System Update</category>
+    </item>
+    <item>
+      <title>Email us - Democracy Forward</title>
+      <link>https://democracyforward.org/cdn-cgi/l/email-protection#d6bfb8b0b996b2b3bbb9b5a4b7b5afb0b9a4a1b7a4b2f8b9a4b1</link>
+      <guid isPermaLink="true">https://democracyforward.org/cdn-cgi/l/email-protection#d6bfb8b0b996b2b3bbb9b5a4b7b5afb0b9a4a1b7a4b2f8b9a4b1</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Democracy Forward</source>
+      <author>Democracy Forward</author>
+      <dc:creator>Democracy Forward</dc:creator>
+      <description>Democracy Forward
+
+Democracy Forward operates with the highest standards of ethics and integrity. Our IMPACT values ground our work, ensuring that we approach our work and community with inclusion, mission-focus, par...</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Democracy Forward&lt;/div&gt;&lt;div style='font-size: 15px;'&gt;&lt;p style='line-height: 1.7; color: #333;'&gt;Democracy Forward operates with the highest standards of ethics and integrity. Our IMPACT values ground our work, ensuring that we approach our work and community with inclusion, mission-focus, partnership and collaboration, accountability and excellence, courage and tenacity. Our legal professionals are bound by codes of professional ethics and operate with the highest standards of professional ethics.&lt;/p&gt;&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://democracyforward.org/cdn-cgi/l/email-protection#d6bfb8b0b996b2b3bbb9b5a4b7b5afb0b9a4a1b7a4b2f8b9a4b1&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:59 +0000</pubDate>
+      <category>Democracy Forward</category>
+    </item>
+    <item>
+      <title>Apply Now - OnPurpose Careers</title>
+      <link>https://multiplier-careers.pinpointhq.com/postings/987f3ac5-61bd-4465-9eab-0c11f376668f?utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://multiplier-careers.pinpointhq.com/postings/987f3ac5-61bd-4465-9eab-0c11f376668f?utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://multiplier-careers.pinpointhq.com/postings/987f3ac5-61bd-4465-9eab-0c11f376668f?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+    </item>
+    <item>
+      <title>Director Of Policy And External Affairs Jr104674 - OnPurpose Careers</title>
+      <link>https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote---Alabama/Director-of-Policy-and-External-Affairs_JR104674-1?utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote---Alabama/Director-of-Policy-and-External-Affairs_JR104674-1?utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote---Alabama/Director-of-Policy-and-External-Affairs_JR104674-1?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+      <category>Leadership</category>
+      <category>Relevance: High</category>
+    </item>
+    <item>
+      <title>Apply Now - OnPurpose Careers</title>
+      <link>https://www.paycomonline.net/v4/ats/web.php/portal/C6E509DA25AF86C245FEA97ACA0FC120/jobs/385035?utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://www.paycomonline.net/v4/ats/web.php/portal/C6E509DA25AF86C245FEA97ACA0FC120/jobs/385035?utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.paycomonline.net/v4/ats/web.php/portal/C6E509DA25AF86C245FEA97ACA0FC120/jobs/385035?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+    </item>
+    <item>
+      <title>Associate Director Gedi Jr00006639 - OnPurpose Careers</title>
+      <link>https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Associate-Director--GEDI_JR00006639-1?utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Associate-Director--GEDI_JR00006639-1?utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Associate-Director--GEDI_JR00006639-1?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+      <category>Leadership</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Managing Director Distric - OnPurpose Careers</title>
+      <link>https://jacqbennettconsulting.applytojob.com/apply/DY8kzFdifh/Managing-Director-Distric?utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://jacqbennettconsulting.applytojob.com/apply/DY8kzFdifh/Managing-Director-Distric?utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://jacqbennettconsulting.applytojob.com/apply/DY8kzFdifh/Managing-Director-Distric?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+      <category>Leadership</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Apply Now - OnPurpose Careers</title>
+      <link>https://recruiting2.ultipro.com/ALZ1000ALZD/JobBoard/8fe6e004-a2b4-4c6f-b43f-6275765c4462/OpportunityDetail?opportunityId=620c214c-f7a8-456e-8425-2d4b73cdb803&amp;utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://recruiting2.ultipro.com/ALZ1000ALZD/JobBoard/8fe6e004-a2b4-4c6f-b43f-6275765c4462/OpportunityDetail?opportunityId=620c214c-f7a8-456e-8425-2d4b73cdb803&amp;utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://recruiting2.ultipro.com/ALZ1000ALZD/JobBoard/8fe6e004-a2b4-4c6f-b43f-6275765c4462/OpportunityDetail?opportunityId=620c214c-f7a8-456e-8425-2d4b73cdb803&amp;amp;utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+    </item>
+    <item>
+      <title>Vp Health And Life Sciences Partnerships Remote Jr4067 - OnPurpose Careers</title>
+      <link>https://acs.wd5.myworkdayjobs.com/ACSCareers/job/GA-Atlanta/VP-Health-and-Life-Sciences-Partnerships---Remote_JR4067?utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://acs.wd5.myworkdayjobs.com/ACSCareers/job/GA-Atlanta/VP-Health-and-Life-Sciences-Partnerships---Remote_JR4067?utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://acs.wd5.myworkdayjobs.com/ACSCareers/job/GA-Atlanta/VP-Health-and-Life-Sciences-Partnerships---Remote_JR4067?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+      <category>Remote</category>
+      <category>Leadership</category>
+    </item>
+    <item>
+      <title>Conservation Programs CoordinatorAlliance for the Shenandoah ValleyHybridVirginia, USFull TimeUSD $45,000 - $60,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/38f6b01b9a0b4c9f8725ec40226585cd-conservation-programs-coordinator-alliance-for-the-shenandoah-valley-new-market</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/38f6b01b9a0b4c9f8725ec40226585cd-conservation-programs-coordinator-alliance-for-the-shenandoah-valley-new-market</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/38f6b01b9a0b4c9f8725ec40226585cd-conservation-programs-coordinator-alliance-for-the-shenandoah-valley-new-market&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Hybrid</category>
+      <category>Full-time</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Recruitment.Html - OnPurpose Careers</title>
+      <link>https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbfbdc9a-a7f6-4833-9211-9b7695508c8f&amp;jobId=669762&amp;utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbfbdc9a-a7f6-4833-9211-9b7695508c8f&amp;jobId=669762&amp;utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbfbdc9a-a7f6-4833-9211-9b7695508c8f&amp;amp;jobId=669762&amp;amp;utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+    </item>
+    <item>
+      <title>Community Outreach CoordinatorAlliance for the Shenandoah ValleyHybridVirginia, USFull TimeUSD $45,000 - $60,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/3f12accd54e54df3bc228433869c384e-community-outreach-coordinator-alliance-for-the-shenandoah-valley-new-market</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/3f12accd54e54df3bc228433869c384e-community-outreach-coordinator-alliance-for-the-shenandoah-valley-new-market</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/3f12accd54e54df3bc228433869c384e-community-outreach-coordinator-alliance-for-the-shenandoah-valley-new-market&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Hybrid</category>
+      <category>Full-time</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Farmlink Project Business Systems Engineer 4299E1E0 B204 4112 8693 A5E5128B4B62 - OnPurpose Careers</title>
+      <link>https://jobs.gusto.com/postings/farmlink-project-business-systems-engineer-4299e1e0-b204-4112-8693-a5e5128b4b62</link>
+      <guid isPermaLink="true">https://jobs.gusto.com/postings/farmlink-project-business-systems-engineer-4299e1e0-b204-4112-8693-a5e5128b4b62</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://jobs.gusto.com/postings/farmlink-project-business-systems-engineer-4299e1e0-b204-4112-8693-a5e5128b4b62&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+    </item>
+    <item>
+      <title>Senior Manager, Member ServicesNational Center for Family PhilanthropyRemoteUnited StatesFull TimeUSD $105,000 - $115,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/fd93b05cf68c459cbe2fc794477809a1-senior-manager-member-services-national-center-for-family-philanthropy-washington</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/fd93b05cf68c459cbe2fc794477809a1-senior-manager-member-services-national-center-for-family-philanthropy-washington</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/fd93b05cf68c459cbe2fc794477809a1-senior-manager-member-services-national-center-for-family-philanthropy-washington&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Remote</category>
+      <category>Full-time</category>
+      <category>Senior</category>
+      <category>Relevance: High</category>
+    </item>
+    <item>
+      <title>Farmlink Project Director Of Agricultural Partnerships Strategy 8B99D76B A373 4396 B020 24289De03B03 - OnPurpose Careers</title>
+      <link>https://jobs.gusto.com/postings/farmlink-project-director-of-agricultural-partnerships-strategy-8b99d76b-a373-4396-b020-24289de03b03</link>
+      <guid isPermaLink="true">https://jobs.gusto.com/postings/farmlink-project-director-of-agricultural-partnerships-strategy-8b99d76b-a373-4396-b020-24289de03b03</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://jobs.gusto.com/postings/farmlink-project-director-of-agricultural-partnerships-strategy-8b99d76b-a373-4396-b020-24289de03b03&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+      <category>Leadership</category>
+      <category>Relevance: High</category>
+    </item>
+    <item>
+      <title>Operations &amp; Administration ManagerOpen ShadowsHybridDistrict of Columbia, USPart TimeUSD $28 - $30 / hour - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/7774c5033b0a4a34bfa69812f383dd97-operations-administration-manager-open-shadows-washington</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/7774c5033b0a4a34bfa69812f383dd97-operations-administration-manager-open-shadows-washington</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/7774c5033b0a4a34bfa69812f383dd97-operations-administration-manager-open-shadows-washington&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Hybrid</category>
+      <category>Part-time</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Farmlink Project Agency Relations Manager Eaed0A59 0F30 43F7 Ad58 1D8C92F02A20 - OnPurpose Careers</title>
+      <link>https://jobs.gusto.com/postings/farmlink-project-agency-relations-manager-eaed0a59-0f30-43f7-ad58-1d8c92f02a20</link>
+      <guid isPermaLink="true">https://jobs.gusto.com/postings/farmlink-project-agency-relations-manager-eaed0a59-0f30-43f7-ad58-1d8c92f02a20</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://jobs.gusto.com/postings/farmlink-project-agency-relations-manager-eaed0a59-0f30-43f7-ad58-1d8c92f02a20&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Executive DirectorWisconsin Prison PartnershipRemoteWisconsin, USFull TimeUSD $70,000 - $90,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/2e662ddad78043cd8c72da35b9c11a7f-executive-director-wisconsin-prison-partnership-madison</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/2e662ddad78043cd8c72da35b9c11a7f-executive-director-wisconsin-prison-partnership-madison</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/2e662ddad78043cd8c72da35b9c11a7f-executive-director-wisconsin-prison-partnership-madison&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:40 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Remote</category>
+      <category>Full-time</category>
+      <category>Leadership</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Development AssociateThe Academy for Jewish ReligionHybridYonkers, NYFull TimeUSD $60,000 - $65,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/a9ec778504c94b6d8a386c3b55fdc692-development-associate-the-academy-for-jewish-religion-yonkers</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/a9ec778504c94b6d8a386c3b55fdc692-development-associate-the-academy-for-jewish-religion-yonkers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/a9ec778504c94b6d8a386c3b55fdc692-development-associate-the-academy-for-jewish-religion-yonkers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Hybrid</category>
+      <category>Full-time</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Associate Director, SecurityThe Jewish MuseumOn-siteNew York, NYFull TimeUSD $135,000 - $145,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/32d5a2e149bf4db18f5d1564299e04b5-associate-director-security-the-jewish-museum-new-york</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/32d5a2e149bf4db18f5d1564299e04b5-associate-director-security-the-jewish-museum-new-york</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/32d5a2e149bf4db18f5d1564299e04b5-associate-director-security-the-jewish-museum-new-york&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>On-site</category>
+      <category>Full-time</category>
+      <category>Leadership</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Executive Director Center For Economic Opportunity Jr00006623 - OnPurpose Careers</title>
+      <link>https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Executive-Director--Center-for-Economic-Opportunity_JR00006623?utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Executive-Director--Center-for-Economic-Opportunity_JR00006623?utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Executive-Director--Center-for-Economic-Opportunity_JR00006623?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+      <category>Leadership</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Community OrganizerMaine Equal JusticeHybridMaine, USFull TimeUSD $56,000 - $68,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/2e3110e73dba4e73bf62494b2a426f41-community-organizer-maine-equal-justice-augusta</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/2e3110e73dba4e73bf62494b2a426f41-community-organizer-maine-equal-justice-augusta</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/2e3110e73dba4e73bf62494b2a426f41-community-organizer-maine-equal-justice-augusta&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Hybrid</category>
+      <category>Full-time</category>
+    </item>
+    <item>
+      <title>Viewrequisition - OnPurpose Careers</title>
+      <link>https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=THEBRIDG12&amp;cws=40&amp;rid=545&amp;utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=THEBRIDG12&amp;cws=40&amp;rid=545&amp;utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=THEBRIDG12&amp;amp;cws=40&amp;amp;rid=545&amp;amp;utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+    </item>
+    <item>
+      <title>NNonprofit Administrative AssistantThe Samuel Lawrence FoundationOn-siteSolana Beach, CAPart TimeAt least USD $26 / hour - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/8547b9174f6046fb858a86d87bd72eeb-nonprofit-administrative-assistant-the-samuel-lawrence-foundation-solana-beach</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/8547b9174f6046fb858a86d87bd72eeb-nonprofit-administrative-assistant-the-samuel-lawrence-foundation-solana-beach</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/8547b9174f6046fb858a86d87bd72eeb-nonprofit-administrative-assistant-the-samuel-lawrence-foundation-solana-beach&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>On-site</category>
+      <category>Part-time</category>
+    </item>
+    <item>
+      <title>Thetrevorproject - OnPurpose Careers</title>
+      <link>https://jobs.lever.co/thetrevorproject/05a47345-3681-4cfd-8081-d6bfb338b5f9?utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://jobs.lever.co/thetrevorproject/05a47345-3681-4cfd-8081-d6bfb338b5f9?utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://jobs.lever.co/thetrevorproject/05a47345-3681-4cfd-8081-d6bfb338b5f9?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+    </item>
+    <item>
+      <title>Associate ControllerAnimal Care Centers of NYCOn-siteNew York, NYFull TimeUSD $80,000 - $85,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/45c760c21ac742b0bcf46961d9508a23-associate-controller-animal-care-centers-of-nyc-new-york</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/45c760c21ac742b0bcf46961d9508a23-associate-controller-animal-care-centers-of-nyc-new-york</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/45c760c21ac742b0bcf46961d9508a23-associate-controller-animal-care-centers-of-nyc-new-york&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>On-site</category>
+      <category>Full-time</category>
+    </item>
+    <item>
+      <title>Remote Chief Of Staff In United States At Rockstar - OnPurpose Careers</title>
+      <link>https://jobs.workable.com/view/c1wEnkkAphy3CeoU8LcMJW/remote-chief-of-staff-in-united-states-at-rockstar?utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://jobs.workable.com/view/c1wEnkkAphy3CeoU8LcMJW/remote-chief-of-staff-in-united-states-at-rockstar?utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://jobs.workable.com/view/c1wEnkkAphy3CeoU8LcMJW/remote-chief-of-staff-in-united-states-at-rockstar?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+      <category>Remote</category>
+      <category>Senior</category>
+      <category>Leadership</category>
+    </item>
+    <item>
+      <title>Behavior Analyst-Trauma InformedYouth VillagesOn-siteMemphis, TNFull Time - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/437a9b73ced849e6a271f7864664cdbd-behavior-analyst-trauma-informed-youth-villages-memphis</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/437a9b73ced849e6a271f7864664cdbd-behavior-analyst-trauma-informed-youth-villages-memphis</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/437a9b73ced849e6a271f7864664cdbd-behavior-analyst-trauma-informed-youth-villages-memphis&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>On-site</category>
+      <category>Full-time</category>
+    </item>
+    <item>
+      <title>Apply Now - OnPurpose Careers</title>
+      <link>https://viviio.bamboohr.com/careers/33?utm_source=onpurposecareers</link>
+      <guid isPermaLink="true">https://viviio.bamboohr.com/careers/33?utm_source=onpurposecareers</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
+      <author>OnPurpose Careers</author>
+      <dc:creator>OnPurpose Careers</dc:creator>
+      <description>OnPurpose Careers</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://viviio.bamboohr.com/careers/33?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>OnPurpose Careers</category>
+    </item>
+    <item>
+      <title>Library DirectorRoeliff Jansen Community LibraryOn-siteHillsdale, NYFull TimeUSD $75,000 - $87,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/38d84cb56bf04028b4fbc40272500f7b-library-director-roeliff-jansen-community-library-hillsdale</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/38d84cb56bf04028b4fbc40272500f7b-library-director-roeliff-jansen-community-library-hillsdale</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/38d84cb56bf04028b4fbc40272500f7b-library-director-roeliff-jansen-community-library-hillsdale&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>On-site</category>
+      <category>Full-time</category>
+      <category>Leadership</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Colegio Buenos Amigos - Fundación Akamasoa ArgentinaFundación Akamasoa ArgentinaOn-siteLima, Provincia de Buenos Aires, ArgentinaFull Time - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/36d2a0dea9974f448c70a1d01842f7a4-colegio-buenos-amigos-fundacion-akamasoa-argentina-fundacion-akamasoa-argentina-lima</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/36d2a0dea9974f448c70a1d01842f7a4-colegio-buenos-amigos-fundacion-akamasoa-argentina-fundacion-akamasoa-argentina-lima</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/36d2a0dea9974f448c70a1d01842f7a4-colegio-buenos-amigos-fundacion-akamasoa-argentina-fundacion-akamasoa-argentina-lima&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>On-site</category>
+      <category>Full-time</category>
+    </item>
+    <item>
+      <title>Legal Aid Staff Attorney CWJC (Central MA)Community Legal Aid &amp; AffiliateHybridWorcester, MAFull TimeUSD $73,000 - $109,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/31a1ff611b81448990ac5048b898d83a-legal-aid-staff-attorney-cwjc-central-ma-community-legal-aid-affiliate-worcester</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/31a1ff611b81448990ac5048b898d83a-legal-aid-staff-attorney-cwjc-central-ma-community-legal-aid-affiliate-worcester</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/31a1ff611b81448990ac5048b898d83a-legal-aid-staff-attorney-cwjc-central-ma-community-legal-aid-affiliate-worcester&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Hybrid</category>
+      <category>Full-time</category>
+      <category>Senior</category>
+    </item>
+    <item>
+      <title>Shelter DirectorTrinity Place ShelterHybridNew York, NYFull TimeUSD $95,000 - $100,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/1ca645d03b3d4648a07034e7798d3c86-shelter-director-trinity-place-shelter-new-york</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/1ca645d03b3d4648a07034e7798d3c86-shelter-director-trinity-place-shelter-new-york</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/1ca645d03b3d4648a07034e7798d3c86-shelter-director-trinity-place-shelter-new-york&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Hybrid</category>
+      <category>Full-time</category>
+      <category>Leadership</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Case ManagerA Supportive Community For AllOn-siteCarnation, WAFull TimeUSD $70,994 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/8e15680912804a66ae6415675a04489e-case-manager-a-supportive-community-for-all-carnation</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/8e15680912804a66ae6415675a04489e-case-manager-a-supportive-community-for-all-carnation</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/8e15680912804a66ae6415675a04489e-case-manager-a-supportive-community-for-all-carnation&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>On-site</category>
+      <category>Full-time</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Senior Director of Finance and OperationsOutright VermontHybridBurlington, VTFull TimeUSD $97,000 - $103,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/18f7bec547114021b0cb9139d412ba31-senior-director-of-finance-and-operations-outright-vermont-burlington</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/18f7bec547114021b0cb9139d412ba31-senior-director-of-finance-and-operations-outright-vermont-burlington</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/18f7bec547114021b0cb9139d412ba31-senior-director-of-finance-and-operations-outright-vermont-burlington&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Hybrid</category>
+      <category>Full-time</category>
+      <category>Senior</category>
+      <category>Leadership</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Community Justice Attorney, Immigrant Rights ProgramAFSC (American Friends Service Committee)HybridNew Jersey, USFull TimeAt least USD $70,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/08e9a4ea179147889f339ba72f6a99d4-community-justice-attorney-immigrant-rights-program-afsc-american-friends-service-committee-newark</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/08e9a4ea179147889f339ba72f6a99d4-community-justice-attorney-immigrant-rights-program-afsc-american-friends-service-committee-newark</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/08e9a4ea179147889f339ba72f6a99d4-community-justice-attorney-immigrant-rights-program-afsc-american-friends-service-committee-newark&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Hybrid</category>
+      <category>Full-time</category>
+      <category>Relevance: Medium</category>
+    </item>
+    <item>
+      <title>Staff Attorney, Detention and Deportation Defense InitiativeAFSC (American Friends Service Committee)HybridNew Jersey, USFull TimeAt least USD $70,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/489940afd8864f93a4c63e7072c851e0-staff-attorney-detention-and-deportation-defense-initiative-afsc-american-friends-service-committee-newark</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/489940afd8864f93a4c63e7072c851e0-staff-attorney-detention-and-deportation-defense-initiative-afsc-american-friends-service-committee-newark</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/489940afd8864f93a4c63e7072c851e0-staff-attorney-detention-and-deportation-defense-initiative-afsc-american-friends-service-committee-newark&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Hybrid</category>
+      <category>Full-time</category>
+      <category>Senior</category>
+    </item>
+    <item>
+      <title>Senior Director, Data OperationsParkinson's FoundationRemoteUnited StatesFull TimeUSD $90,000 - $110,000 / year - Idealist</title>
+      <link>https://www.idealist.org/en/nonprofit-job/13199a0eb7924c7980b04dcfcfdb8432-senior-director-data-operations-parkinsons-foundation-miami</link>
+      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/13199a0eb7924c7980b04dcfcfdb8432-senior-director-data-operations-parkinsons-foundation-miami</guid>
+      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
+      <author>Idealist</author>
+      <dc:creator>Idealist</dc:creator>
+      <description>Idealist</description>
+      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/13199a0eb7924c7980b04dcfcfdb8432-senior-director-data-operations-parkinsons-foundation-miami&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <pubDate>Wed, 30 Dec 2026 18:41:39 +0000</pubDate>
+      <category>Idealist</category>
+      <category>Remote</category>
+      <category>Full-time</category>
+      <category>Senior</category>
+      <category>Leadership</category>
+      <category>Relevance: Medium</category>
     </item>
     <item>
       <title>Email us - Democracy Forward</title>
@@ -939,513 +1465,6 @@ StaffSep 24, 2026</description>
       <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.paycomonline.net/v4/ats/web.php/portal/BE1660BE3D0630C7C609C2764DD1B065/jobs/245189?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
       <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
       <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Charter Impact - OnPurpose Careers</title>
-      <link>https://jobs.lever.co/charter-impact/0d57b5ba-a11f-4fa4-b6b5-87f0793de00d?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://jobs.lever.co/charter-impact/0d57b5ba-a11f-4fa4-b6b5-87f0793de00d?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://jobs.lever.co/charter-impact/0d57b5ba-a11f-4fa4-b6b5-87f0793de00d?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Apply Now - OnPurpose Careers</title>
-      <link>https://bluecirclehealth.careers.hibob.com/jobs/6ebfad63-dfbb-4532-a9f6-bbb226ff4dc5?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://bluecirclehealth.careers.hibob.com/jobs/6ebfad63-dfbb-4532-a9f6-bbb226ff4dc5?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://bluecirclehealth.careers.hibob.com/jobs/6ebfad63-dfbb-4532-a9f6-bbb226ff4dc5?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Codeforamerica - OnPurpose Careers</title>
-      <link>https://job-boards.greenhouse.io/codeforamerica/jobs/8413080?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://job-boards.greenhouse.io/codeforamerica/jobs/8413080?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://job-boards.greenhouse.io/codeforamerica/jobs/8413080?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Industriouslabs - OnPurpose Careers</title>
-      <link>https://job-boards.greenhouse.io/industriouslabs/jobs/5336453007?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://job-boards.greenhouse.io/industriouslabs/jobs/5336453007?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://job-boards.greenhouse.io/industriouslabs/jobs/5336453007?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Corporate Pro Bono Specialist Part Time Temporary - OnPurpose Careers</title>
-      <link>https://taprootfoundation.recruitee.com/o/corporate-pro-bono-specialist-part-time-temporary-1?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://taprootfoundation.recruitee.com/o/corporate-pro-bono-specialist-part-time-temporary-1?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://taprootfoundation.recruitee.com/o/corporate-pro-bono-specialist-part-time-temporary-1?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-      <category>Part-time</category>
-    </item>
-    <item>
-      <title>Senior Associate Embodied Carbon Buildings Program R 101679 - OnPurpose Careers</title>
-      <link>https://rockymountain.wd1.myworkdayjobs.com/RMI/job/Remote---US/Senior-Associate--Embodied-Carbon---Buildings-Program_R-101679-1?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://rockymountain.wd1.myworkdayjobs.com/RMI/job/Remote---US/Senior-Associate--Embodied-Carbon---Buildings-Program_R-101679-1?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://rockymountain.wd1.myworkdayjobs.com/RMI/job/Remote---US/Senior-Associate--Embodied-Carbon---Buildings-Program_R-101679-1?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-      <category>Senior</category>
-      <category>Relevance: Medium</category>
-    </item>
-    <item>
-      <title>Vp Content Creative - OnPurpose Careers</title>
-      <link>https://xprize.applytojob.com/apply/XQqF9F8Hj6/VP-Content-Creative?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://xprize.applytojob.com/apply/XQqF9F8Hj6/VP-Content-Creative?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://xprize.applytojob.com/apply/XQqF9F8Hj6/VP-Content-Creative?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-      <category>Leadership</category>
-    </item>
-    <item>
-      <title>Apply Now - OnPurpose Careers</title>
-      <link>https://tiltcollective.teamtailor.com/jobs/8942968-associate-grants?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://tiltcollective.teamtailor.com/jobs/8942968-associate-grants?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://tiltcollective.teamtailor.com/jobs/8942968-associate-grants?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Apply Now - OnPurpose Careers</title>
-      <link>https://www.paycomonline.net/v4/ats/web.php/portal/BE1660BE3D0630C7C609C2764DD1B065/jobs/245184?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://www.paycomonline.net/v4/ats/web.php/portal/BE1660BE3D0630C7C609C2764DD1B065/jobs/245184?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.paycomonline.net/v4/ats/web.php/portal/BE1660BE3D0630C7C609C2764DD1B065/jobs/245184?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Senior Director Of Career Servic - OnPurpose Careers</title>
-      <link>https://upwardlyglobal.applytojob.com/apply/Mj0ZZhmBrQ/Senior-Director-Of-Career-Servic?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://upwardlyglobal.applytojob.com/apply/Mj0ZZhmBrQ/Senior-Director-Of-Career-Servic?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://upwardlyglobal.applytojob.com/apply/Mj0ZZhmBrQ/Senior-Director-Of-Career-Servic?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-      <category>Senior</category>
-      <category>Leadership</category>
-      <category>Relevance: Medium</category>
-    </item>
-    <item>
-      <title>People And Talent Manager - OnPurpose Careers</title>
-      <link>https://humansincontrol.org/careers/people-and-talent-manager?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://humansincontrol.org/careers/people-and-talent-manager?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://humansincontrol.org/careers/people-and-talent-manager?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-      <category>Relevance: Medium</category>
-    </item>
-    <item>
-      <title>Apply Now - OnPurpose Careers</title>
-      <link>https://job-boards.greenhouse.io/eqfund/jobs/8993191002?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://job-boards.greenhouse.io/eqfund/jobs/8993191002?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://job-boards.greenhouse.io/eqfund/jobs/8993191002?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Application - OnPurpose Careers</title>
-      <link>https://www.thorn.org/careers/application/?gh_jid=8991923002&amp;utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://www.thorn.org/careers/application/?gh_jid=8991923002&amp;utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.thorn.org/careers/application/?gh_jid=8991923002&amp;amp;utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Special Projects Lead - OnPurpose Careers</title>
-      <link>https://humansincontrol.org/careers/special-projects-lead?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://humansincontrol.org/careers/special-projects-lead?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://humansincontrol.org/careers/special-projects-lead?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-      <category>Senior</category>
-    </item>
-    <item>
-      <title>City Director - OnPurpose Careers</title>
-      <link>https://upwardlyglobal.applytojob.com/apply/k2G6PEHUh3/City-Director?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://upwardlyglobal.applytojob.com/apply/k2G6PEHUh3/City-Director?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://upwardlyglobal.applytojob.com/apply/k2G6PEHUh3/City-Director?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-      <category>Leadership</category>
-      <category>Relevance: Medium</category>
-    </item>
-    <item>
-      <title>Program Services CoordinatorThe Barnabas NetworkOn-siteGreensboro, NCFull TimeUSD $42,000 / year - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/fc3596c88a6e43f3b77ae2614aedfd06-program-services-coordinator-the-barnabas-network-greensboro</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/fc3596c88a6e43f3b77ae2614aedfd06-program-services-coordinator-the-barnabas-network-greensboro</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/fc3596c88a6e43f3b77ae2614aedfd06-program-services-coordinator-the-barnabas-network-greensboro&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>On-site</category>
-      <category>Full-time</category>
-      <category>Relevance: Medium</category>
-    </item>
-    <item>
-      <title>Irreplaceable - OnPurpose Careers</title>
-      <link>https://jobs.dover.com/Irreplaceable/f0486ff7-deae-449f-931f-d0ffdd9c68a0?rs=47115618&amp;utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://jobs.dover.com/Irreplaceable/f0486ff7-deae-449f-931f-d0ffdd9c68a0?rs=47115618&amp;utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://jobs.dover.com/Irreplaceable/f0486ff7-deae-449f-931f-d0ffdd9c68a0?rs=47115618&amp;amp;utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Community Field Marketing Manager 43985Ddc4A2680D98A54E003A70Cf5A9 - OnPurpose Careers</title>
-      <link>https://careers.groundswell.io/Community-Field-Marketing-Manager-43985ddc4a2680d98a54e003a70cf5a9?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://careers.groundswell.io/Community-Field-Marketing-Manager-43985ddc4a2680d98a54e003a70cf5a9?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://careers.groundswell.io/Community-Field-Marketing-Manager-43985ddc4a2680d98a54e003a70cf5a9?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-      <category>Relevance: Medium</category>
-    </item>
-    <item>
-      <title>Senior Writer/EditorBrady United Against Gun ViolenceHybridWashington, DCFull TimeUSD $90,000 - $115,000 / year - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/951b4816d55741cf975faeb66ffd2b7f-senior-writereditor-brady-united-against-gun-violence-washington</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/951b4816d55741cf975faeb66ffd2b7f-senior-writereditor-brady-united-against-gun-violence-washington</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/951b4816d55741cf975faeb66ffd2b7f-senior-writereditor-brady-united-against-gun-violence-washington&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>Hybrid</category>
-      <category>Full-time</category>
-      <category>Senior</category>
-    </item>
-    <item>
-      <title>Pro Human Ai Coalition - OnPurpose Careers</title>
-      <link>https://apply.workable.com/pro-human-ai-coalition/j/E16B03BBB1/?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://apply.workable.com/pro-human-ai-coalition/j/E16B03BBB1/?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://apply.workable.com/pro-human-ai-coalition/j/E16B03BBB1/?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Senior Director, External Affairs and DevelopmentROBONATION INCRemoteUnited StatesFull TimeUSD $90,000 - $120,000 / year - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/8b3d6815432746c6a22be3151036b400-senior-director-external-affairs-and-development-robonation-inc-arlington</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/8b3d6815432746c6a22be3151036b400-senior-director-external-affairs-and-development-robonation-inc-arlington</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/8b3d6815432746c6a22be3151036b400-senior-director-external-affairs-and-development-robonation-inc-arlington&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>Remote</category>
-      <category>Full-time</category>
-      <category>Senior</category>
-      <category>Leadership</category>
-      <category>Relevance: Medium</category>
-    </item>
-    <item>
-      <title>Application - OnPurpose Careers</title>
-      <link>https://www.thorn.org/careers/application/?gh_jid=8998035002&amp;utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://www.thorn.org/careers/application/?gh_jid=8998035002&amp;utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.thorn.org/careers/application/?gh_jid=8998035002&amp;amp;utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Communications ManagerWashington Area Bicyclist AssociationHybridWashington, DCFull TimeUSD $65,000 - $75,000 / year - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/e4bf8c1bd2a444a0942b1e74dba43dc6-communications-manager-washington-area-bicyclist-association-washington</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/e4bf8c1bd2a444a0942b1e74dba43dc6-communications-manager-washington-area-bicyclist-association-washington</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/e4bf8c1bd2a444a0942b1e74dba43dc6-communications-manager-washington-area-bicyclist-association-washington&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>Hybrid</category>
-      <category>Full-time</category>
-      <category>Relevance: Medium</category>
-    </item>
-    <item>
-      <title>Application - OnPurpose Careers</title>
-      <link>https://www.thorn.org/careers/application/?gh_jid=8991916002&amp;utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://www.thorn.org/careers/application/?gh_jid=8991916002&amp;utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.thorn.org/careers/application/?gh_jid=8991916002&amp;amp;utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Community Engagement &amp; Events CoordinatorOn Our Own of MarylandHybridBaltimore, MDFull TimeUSD $45,000 - $47,500 / year - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/c4be32e413834573ac9c73958cf7bd5d-community-engagement-events-coordinator-on-our-own-of-maryland-baltimore</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/c4be32e413834573ac9c73958cf7bd5d-community-engagement-events-coordinator-on-our-own-of-maryland-baltimore</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/c4be32e413834573ac9c73958cf7bd5d-community-engagement-events-coordinator-on-our-own-of-maryland-baltimore&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>Hybrid</category>
-      <category>Full-time</category>
-      <category>Relevance: Medium</category>
-    </item>
-    <item>
-      <title>Reproductivefreedomforall - OnPurpose Careers</title>
-      <link>https://job-boards.greenhouse.io/reproductivefreedomforall/jobs/5331370007?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://job-boards.greenhouse.io/reproductivefreedomforall/jobs/5331370007?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://job-boards.greenhouse.io/reproductivefreedomforall/jobs/5331370007?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-    </item>
-    <item>
-      <title>Faculty BEAM Summer Away CAThe Art of Problem Solving Initiative, Inc.On-siteClaremont, CAFull TimeUSD $6,100 - $6,700 / year - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/c045f71c32a749ed94801f808a6a337a-faculty-beam-summer-away-ca-the-art-of-problem-solving-initiative-inc-claremont</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/c045f71c32a749ed94801f808a6a337a-faculty-beam-summer-away-ca-the-art-of-problem-solving-initiative-inc-claremont</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/c045f71c32a749ed94801f808a6a337a-faculty-beam-summer-away-ca-the-art-of-problem-solving-initiative-inc-claremont&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>On-site</category>
-      <category>Full-time</category>
-    </item>
-    <item>
-      <title>Faculty BEAM Discovery LAThe Art of Problem Solving Initiative, Inc.On-siteLos Angeles, CAFull TimeUSD $6,100 - $6,700 / year - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/c249c9c0198e48f0b93be750566f923a-faculty-beam-discovery-la-the-art-of-problem-solving-initiative-inc-los-angeles</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/c249c9c0198e48f0b93be750566f923a-faculty-beam-discovery-la-the-art-of-problem-solving-initiative-inc-los-angeles</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/c249c9c0198e48f0b93be750566f923a-faculty-beam-discovery-la-the-art-of-problem-solving-initiative-inc-los-angeles&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>On-site</category>
-      <category>Full-time</category>
-    </item>
-    <item>
-      <title>Faculty BEAM Discovery NYCThe Art of Problem Solving Initiative, Inc.On-siteNew York, NYFull TimeUSD $6,100 - $6,700 / year - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/525c2d3ad7c1427a98dff3fa5323017f-faculty-beam-discovery-nyc-the-art-of-problem-solving-initiative-inc-new-york</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/525c2d3ad7c1427a98dff3fa5323017f-faculty-beam-discovery-nyc-the-art-of-problem-solving-initiative-inc-new-york</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/525c2d3ad7c1427a98dff3fa5323017f-faculty-beam-discovery-nyc-the-art-of-problem-solving-initiative-inc-new-york&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>On-site</category>
-      <category>Full-time</category>
-    </item>
-    <item>
-      <title>IIndividual Giving DirectorGO ProjectHybridNew York, NYFull TimeUSD $85,000 - $90,000 / year - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/02a73880420c4d6dac3e096b0c62e589-individual-giving-director-go-project-new-york</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/02a73880420c4d6dac3e096b0c62e589-individual-giving-director-go-project-new-york</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/02a73880420c4d6dac3e096b0c62e589-individual-giving-director-go-project-new-york&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>Hybrid</category>
-      <category>Full-time</category>
-      <category>Leadership</category>
-      <category>Relevance: Medium</category>
-    </item>
-    <item>
-      <title>Organizer (California)New Advocacy Organization for AI RegulationRemoteCalifornia, USContract/FreelanceUSD $8,500 - $10,000 / month - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/9a9d371641234487b1666a8014fd2266-organizer-california-new-advocacy-organization-for-ai-regulation-san-francisco</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/9a9d371641234487b1666a8014fd2266-organizer-california-new-advocacy-organization-for-ai-regulation-san-francisco</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/9a9d371641234487b1666a8014fd2266-organizer-california-new-advocacy-organization-for-ai-regulation-san-francisco&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>Remote</category>
-      <category>Contract</category>
-      <category>Relevance: Medium</category>
-    </item>
-    <item>
-      <title>Operations DirectorNew Advocacy Organization for AI RegulationRemoteUnited StatesFull TimeUSD $160,000 - $180,000 / year - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/f392052cf5be48f9a7fa65cdd3acc478-operations-director-new-advocacy-organization-for-ai-regulation-new-york</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/f392052cf5be48f9a7fa65cdd3acc478-operations-director-new-advocacy-organization-for-ai-regulation-new-york</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/f392052cf5be48f9a7fa65cdd3acc478-operations-director-new-advocacy-organization-for-ai-regulation-new-york&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>Remote</category>
-      <category>Full-time</category>
-      <category>Leadership</category>
-      <category>Relevance: High</category>
-    </item>
-    <item>
-      <title>Campaign Manager (California)New Advocacy Organization for AI RegulationRemoteCalifornia, USContract/FreelanceUSD $15,000 - $20,000 / month - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/fb867fe22d1747838c870e3f63e20480-campaign-manager-california-new-advocacy-organization-for-ai-regulation-san-francisco</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/fb867fe22d1747838c870e3f63e20480-campaign-manager-california-new-advocacy-organization-for-ai-regulation-san-francisco</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/fb867fe22d1747838c870e3f63e20480-campaign-manager-california-new-advocacy-organization-for-ai-regulation-san-francisco&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>Remote</category>
-      <category>Contract</category>
-      <category>Relevance: High</category>
-    </item>
-    <item>
-      <title>Volunteer Programs DirectorOMUTUKUVU PROJECTHybridMayuge, Eastern Region, UgandaFull Time - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/fd5f89d90146479c9480517de00f83c4-volunteer-programs-director-omutukuvu-project-mayuge</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/fd5f89d90146479c9480517de00f83c4-volunteer-programs-director-omutukuvu-project-mayuge</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/fd5f89d90146479c9480517de00f83c4-volunteer-programs-director-omutukuvu-project-mayuge&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>Hybrid</category>
-      <category>Full-time</category>
-      <category>Volunteer</category>
-      <category>Leadership</category>
-      <category>Relevance: High</category>
-    </item>
-    <item>
-      <title>Volunteer Programs DirectorOMUTUKUVU PROJECTHybridMayuge, Eastern Region, UgandaPart Time - Idealist</title>
-      <link>https://www.idealist.org/en/nonprofit-job/9f1d511a9af847a592b50d08b043dc56-volunteer-programs-director-omutukuvu-project-mayuge</link>
-      <guid isPermaLink="true">https://www.idealist.org/en/nonprofit-job/9f1d511a9af847a592b50d08b043dc56-volunteer-programs-director-omutukuvu-project-mayuge</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Idealist</source>
-      <author>Idealist</author>
-      <dc:creator>Idealist</dc:creator>
-      <description>Idealist</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Idealist&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://www.idealist.org/en/nonprofit-job/9f1d511a9af847a592b50d08b043dc56-volunteer-programs-director-omutukuvu-project-mayuge&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Fri, 25 Dec 2026 16:09:53 +0000</pubDate>
-      <category>Idealist</category>
-      <category>Hybrid</category>
-      <category>Part-time</category>
-      <category>Volunteer</category>
-      <category>Leadership</category>
-      <category>Relevance: High</category>
-    </item>
-    <item>
-      <title>Email us - Democracy Forward</title>
-      <link>https://democracyforward.org/cdn-cgi/l/email-protection#375e5951587753525a58544556544e5158454056455319584550</link>
-      <guid isPermaLink="true">https://democracyforward.org/cdn-cgi/l/email-protection#375e5951587753525a58544556544e5158454056455319584550</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">Democracy Forward</source>
-      <author>Democracy Forward</author>
-      <dc:creator>Democracy Forward</dc:creator>
-      <description>Democracy Forward
-
-Democracy Forward operates with the highest standards of ethics and integrity. Our IMPACT values ground our work, ensuring that we approach our work and community with inclusion, mission-focus, par...</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 Democracy Forward&lt;/div&gt;&lt;div style='font-size: 15px;'&gt;&lt;p style='line-height: 1.7; color: #333;'&gt;Democracy Forward operates with the highest standards of ethics and integrity. Our IMPACT values ground our work, ensuring that we approach our work and community with inclusion, mission-focus, partnership and collaboration, accountability and excellence, courage and tenacity. Our legal professionals are bound by codes of professional ethics and operate with the highest standards of professional ethics.&lt;/p&gt;&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://democracyforward.org/cdn-cgi/l/email-protection#375e5951587753525a58544556544e5158454056455319584550&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Thu, 24 Dec 2026 16:01:48 +0000</pubDate>
-      <category>Democracy Forward</category>
-    </item>
-    <item>
-      <title>Farmlink Project Director Of Agricultural Partnerships Strategy 8B99D76B A373 4396 B020 24289De03B03 - OnPurpose Careers</title>
-      <link>https://jobs.gusto.com/postings/farmlink-project-director-of-agricultural-partnerships-strategy-8b99d76b-a373-4396-b020-24289de03b03?utm_source=onpurposecareers</link>
-      <guid isPermaLink="true">https://jobs.gusto.com/postings/farmlink-project-director-of-agricultural-partnerships-strategy-8b99d76b-a373-4396-b020-24289de03b03?utm_source=onpurposecareers</guid>
-      <source url="https://zoellerk.github.io/Job-search/feed.xml">OnPurpose Careers</source>
-      <author>OnPurpose Careers</author>
-      <dc:creator>OnPurpose Careers</dc:creator>
-      <description>OnPurpose Careers</description>
-      <content:encoded>&lt;div style='background: #667eea; color: white; padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;'&gt;🏢 OnPurpose Careers&lt;/div&gt;&lt;div style='margin-top: 24px; text-align: center; padding: 16px; background: #f8f9fa; border-radius: 4px;'&gt;&lt;a href=&quot;https://jobs.gusto.com/postings/farmlink-project-director-of-agricultural-partnerships-strategy-8b99d76b-a373-4396-b020-24289de03b03?utm_source=onpurposecareers&quot; style='background: #667eea; color: white; padding: 10px 24px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: 600;'&gt;Apply for this Position&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <pubDate>Thu, 24 Dec 2026 16:01:18 +0000</pubDate>
-      <category>OnPurpose Careers</category>
-      <category>Leadership</category>
-      <category>Relevance: High</category>
     </item>
   </channel>
 </rss>
